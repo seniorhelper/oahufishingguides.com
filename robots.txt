@@ -1,5 +1,5 @@
 # robots.txt — OahuFishingGuides.com
-# Managed by Eye To Ad Media | eyetoad.com | sales@eyetoad.com
+# Managed by Eye To Ad Media | eyetoad.com
 
 # ── Standard Search Engines ──
 User-agent: Googlebot
