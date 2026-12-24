@@ -52,3 +52,4 @@ footer{background:var(--navy);color:#cfe0f5;margin-top:56px;padding:34px 22px;fo
 footer a{color:#fff}footer p{color:#cfe0f5;margin-bottom:8px}
 footer .fl{display:flex;flex-wrap:wrap;gap:8px 20px;margin-bottom:14px}
 .skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:99}
+.btn-c{background:#c2401e}.breadcrumb a,.breadcrumb-bar nav a,.scx-note a,footer span a[href="https://eyetoad.com"]{text-decoration:underline}
